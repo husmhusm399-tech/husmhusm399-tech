@@ -1,16 +1,41 @@
-## Hi there 👋
+# 👋 أهلاً بك! أنا هيثم الهاشمي | Haitham Al-Hashemi (XDR)
 
-<!--
-**husmhusm399-tech/husmhusm399-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+مطور تطبيقات ومبرمج مستقل، وصانع محتوى رقمي وتقني، ومؤسس **شبكة XDR**.  
+أعمل على بناء التطبيقات، هندسة السكربتات وأدوات الأتمتة، وصناعة محتوى متكامل يجمع بين التقنية، التعليم، والترفيه.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 المدونة والمنصة التعريفية الرسمية
+- 🔗 [Haitham Al-Hashemi Portfolio & Blog](https://haitham-alhashemi.netlify.app/)
+
+---
+
+## 📺 شبكة XDR على يوتيوب (القنوات الرسمية)
+
+- 💻 **القناة التقنية — Haitham Al-Hashemi | XDR:** شروحات تطبيقات، مراجعات تقنية، سكربتات، وتحليلات رقمية  
+  👉 https://www.youtube.com/@Haitham-Al-Hashemi
+
+- 🕯️ **قناة الأطفال التعليمية — شمعون | XDR:** أغاني وأناشيد لطيفة، تعليم الحروف والأرقام والألوان، وقصص تربوية للصغار  
+  👉 https://www.youtube.com/@ShamoonXDR
+
+- 😂 **القناة الترفيهية — هيثم وعلي طشة | XDR:** مغامرات، تحديات، طشات عفوية، وفصلات بدون رسميات  
+  👉 https://www.youtube.com/@HaithamAliTasha
+
+---
+
+## 🛠️ المهارات والتقنيات
+- **Mobile & App Development:** Android, Java, Kotlin, Sketchware Pro, AIDE
+- **Web & Scripting:** HTML, CSS, JavaScript, Python
+- **Databases & Backend:** Firebase, Cloud Firestore, PostgreSQL, Supabase
+- **Workflows & Tools:** APK inspection, UI/layout recovery, router & network configuration
+
+---
+
+## 🚀 أبرز المشاريع والهوية
+- **XDR Network:** منظومة متعددة القنوات تربط المحتوى التقني والتعليمي والترفيهي تحت هوية واحدة.
+- **مشاريع تطبيقات:** تطوير أنظمة تفاعل ومهام مصغّرة وتكامل قواعد البيانات والواجهات.
+
+---
+
+## 📩 للتواصل والأعمال
+- **Email:** Husmhusm399@gmail.com
